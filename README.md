@@ -1,5 +1,22 @@
 ## Hi, I'm Manali  👋
+About Me
+DevOps
+AWS
+RPA Developer
+Automation Anywhere & UiPath
+Python Automation
 
+
+Skills
+Automation Anywhere
+UiPath
+Python
+GitHub Actions
+SQL
+
+Certifications
+Automation Anywhere
+UiPath
 <!--
 **manalipedgaonkar/manalipedgaonkar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
