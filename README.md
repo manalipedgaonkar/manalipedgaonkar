@@ -1,22 +1,30 @@
 ## Hi, I'm Manali  👋
 About Me
-DevOps
-AWS
-RPA Developer
-Automation Anywhere & UiPath
-Python Automation
+- DevOps
+- RPA Developer
+- Automation Anywhere & UiPath
+- Python Automation
 
 
 Skills
-Automation Anywhere
-UiPath
-Python
-GitHub Actions
-SQL
+- Linux
+- Shell Scripting
+- Docker
+- Kubernetes
+- Grafana
+- Promethus
+- Jenkins
+- CI\CD
+- AWS
+- Automation Anywhere
+- UiPath
+- Python
+- GitHub Actions
+
 
 Certifications
-Automation Anywhere
-UiPath
+- Automation Anywhere
+- UiPath
 <!--
 **manalipedgaonkar/manalipedgaonkar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
